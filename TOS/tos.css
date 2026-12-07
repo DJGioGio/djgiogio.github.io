@@ -7,6 +7,11 @@ h1, h2, h3, p, a {
     font-family: Acumin-RPro;
 }
 
+p{
+    font-size: 24px;
+    line-height: 100%;
+}
+
 body {
     background-color: black;
     color: white;
